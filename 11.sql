@@ -1,0 +1,1 @@
+DROP TABLE nombre_tabla CASCADE;
